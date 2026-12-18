@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casamento Ludmila & Karol</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f7f3ee;      /* Off-white */
+            --card-bg: #ffffff;       /* Branco */
+            --primary: #b85d43;       /* Terracota principal */
+            --primary-dark: #964731;  /* Terracota escuro (hover) */
+            --accent: #d49a89;        /* Terracota suave (detalhes) */
+            --text-dark: #2f2623;     /* Marrom quase preto para leitura suave */
+            --text-muted: #6e5f5a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 20px 15px;
+        }
+
+        .container {
+            max-width: 540px;
+            width: 100%;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(47, 38, 35, 0.06);
+            overflow: hidden;
+            border: 1px solid rgba(184, 93, 67, 0.2);
+            text-align: center;
+            padding: 45px 30px;
+        }
+
+        .subtitle {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.4rem;
+            font-weight: 400;
+            color: var(--text-dark);
+            line-height: 1.1;
+            margin-bottom: 18px;
+        }
+
+        h1 span {
+            display: block;
+            font-size: 2rem;
+            color: var(--primary);
+            font-style: italic;
+            margin: 4px 0;
+        }
+
+        .divider {
+            width: 60px;
+            height: 1px;
+            background-color: var(--accent);
+            margin: 22px auto;
+        }
+
+        .quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            padding: 0 10px;
+        }
+
+        .date-box {
+            background-color: var(--bg-color);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 28px;
+        }
+
+        .date-main {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+
+        .date-sub {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 4px;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .time-box {
+            background: var(--bg-color);
+            border: 1px solid rgba(184, 93, 67, 0.18);
+            border-radius: 10px;
+            padding: 10px 8px;
+            min-width: 68px;
+        }
+
+        .time-box span {
+            display: block;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.7rem;
+            font-weight: 600;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .time-box small {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+        }
+
+        .location {
+            margin-bottom: 32px;
+        }
+
+        .location h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .location p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 14px 24px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--bg-color);
+        }
+
+        footer {
+            margin-top: 35px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <p class="subtitle">Com a bênção de Deus e de seus pais</p>
+
+        <h1>
+            Ludmila
+            <span>&amp;</span>
+            Karol
+        </h1>
+
+        <div class="divider"></div>
+
+        <p class="quote">
+            "Convidam para a cerimônia de seu casamento e celebram com alegria o início desta nova etapa."
+        </p>
+
+        <div class="date-box">
+            <div class="date-main">24 de Abril de 2027</div>
+            <!-- ALTERAR O HORÁRIO ABAIXO -->
+            <div class="date-sub">Sábado · às 16h00</div>
+        </div>
+
+        <div class="countdown" id="countdown">
+            <div class="time-box"><span id="days">00</span><small>Dias</small></div>
+            <div class="time-box"><span id="hours">00</span><small>Horas</small></div>
+            <div class="time-box"><span id="minutes">00</span><small>Min</small></div>
+            <div class="time-box"><span id="seconds">00</span><small>Seg</small></div>
+        </div>
+
+        <div class="location">
+            <h2>Local da Cerimônia</h2>
+            <p>Rua Joaquim Alexandre de Souza, nº 437</p>
+            <p>Cocho D'Água · Rio Acima/MG</p>
+        </div>
+
+        <div class="buttons">
+            <!-- ALTERAR O NÚMERO DO WHATSAPP ABAIXO -->
+            <a href="https://wa.me!" 
+               target="_blank" 
+               class="btn btn-primary">
+                Confirmar Presença (WhatsApp)
+            </a>
+
+            <!-- BOTÃO QUE LEVA PARA A LISTA DE PRESENTES -->
+            <a href="presentes.html" class="btn btn-outline">
+                Lista de Presentes
+            </a>
+
+            <a href="https://google.com" 
+               target="_blank" 
+               class="btn btn-outline">
+                Ver Localização no Mapa
+            </a>
+        </div>
+
+        <footer>
+            Esperamos por você!
+        </footer>
+    </div>
+
+    <script>
+        const weddingDate = new Date("April 24, 2027 16:00:00").getTime();
+
+        const timer = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+
+            if (distance < 0) {
+                clearInterval(timer);
+                document.getElementById("countdown").innerHTML = "<p>Chegou o grande dia!</p>";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+        }, 1000);
+    </script>
+
+</body>
+</html>
